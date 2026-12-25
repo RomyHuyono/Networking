@@ -1,6 +1,31 @@
 # Enterprise Campus Network Design
 ## This Project Was Created To Illustrate Network Topology & Infranstructure In Big Scale (Like University, Center Office & Hospital)
 
+## Things that we need to do
+1. Set The Topology
+2. Set The VLAN Table
+3. Set The IP Address Table
+4. Configuring The HRD & ADMIN Switch
+5. Configuring The IT & DEV Switch
+6. Configuring The FINANCE Switch
+7. Configuring The GUEST-WIFI Switch
+8. Configuring The Distribution Switch (DIST_SW1)
+9. Configuring The Disttribution Switch (DIST_SW2)
+10. Configuring The Core Switch (CORE-SW1)
+11. Configuring Gateway SVI For VLAN 10 & 20 (Main Route DIST_SW1)
+12. Configuring Trunk To DIST_SW1
+13. Configuring Routed Port To Router-Edge & CORE-SW2
+14. Configuring DHCP Pool For VLAN 10 & 20
+15. Configuring Dynamic Routing OSPF (CORE-SW1)
+16. Configuring The Core Switch (CORE-SW2)
+17. Configuring Gateway SVI For VLAN 10 & 20 (Main Route DIST_SW2)
+18. Configuring Trunk To DIST_SW2
+19. Configuring Routed Port To Router-Edge & CORE-SW1
+20. Configuring DHCP Pool For VLAN 30 & 40
+21. Configuring Dynamic Routing OSPF (CORE-SW2)
+22. Security Configuration (ACL Isolate The Guest Wifi )
+23. Configuration On Router-Edge
+
 ## Topology 
 ![Topology image](images/topology.png)
 
@@ -220,7 +245,7 @@ CORE-SW1(dhcp-config)#dns-server 8.8.8.8
 CORE-SW1(dhcp-config)#exit
 ```
 
-### Configuring Dynamic Routing OSPF
+### Configuring Dynamic Routing OSPF (CORE-SW1)
 ```cisco
 CORE-SW1(config)#router ospf 1
 CORE-SW1(config-router)#router-id 1.1.1.1
@@ -299,7 +324,7 @@ CORE-SW2(dhcp-config)#dns-server 8.8.8.8
 CORE-SW2(dhcp-config)#exit
 ```
 
-### Configuring Dynamic Routing OSPF
+### Configuring Dynamic Routing OSPF (CORE-SW2)
 ```cisco
 CORE-SW2(config)#router ospf 1
 CORE-SW2(config-router)#router-id 2.2.2.2
