@@ -1,6 +1,18 @@
 # Small-Business Inter-VLAN Routing & Network Segmentation Infrastructure
 ## This project was created to illustrate the network topology of a small company or small startup that is just starting its business journey
 
+## Things that we need to do 
+1. Set The Topology
+2. Set The VLAN Table
+3. Set The IP Address Table
+4. Activates The Main Physical Interface
+5. Setup The VLAN And VLAN Name
+6. Setup Switchport Mode & Access
+7. Setup Trunk Port Configuration On Switch
+8. Configuring Router On-Stick
+9. Configuring IP Exception
+10. Configuring Router As DHCP
+
 ## Topology
 ![Topology image](images/topology.png)
 
