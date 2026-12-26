@@ -154,7 +154,7 @@ DIST_SW1(config-vlan)#name FINANCE
 DIST_SW1(config-vlan)#vlan 40
 DIST_SW1(config-vlan)#name GUEST
 DIST_SW1(config-vlan)#exit
-DIST_SW1(config)#interface range fa0/1 - 2, gi0/1
+DIST_SW1(config)#interface range fa0/1 - 3
 DIST_SW1(config-if-range)#switchport mode trunk
 DIST_SW1(config-if-range)#end
 DIST_SW1#write memory
@@ -175,7 +175,7 @@ DIST_SW2(config-vlan)#name FINANCE
 DIST_SW2(config-vlan)#vlan 40
 DIST_SW2(config-vlan)#name GUEST
 DIST_SW2(config-vlan)#exit
-DIST_SW2(config)#interface range fa0/1 - 2, gi0/1
+DIST_SW2(config)#interface range fa0/1 - 3
 DIST_SW2(config-if-range)#switchport mode trunk
 DIST_SW2(config-if-range)#end
 DIST_SW2#write memory
